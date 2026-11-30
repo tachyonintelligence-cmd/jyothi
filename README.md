@@ -1,2 +1,5 @@
-# jyothi
-Digital visiting card — Jyothi [cb:02599d3b-072a-4039-b654-54a99e05b2e2]
+# Jyothi — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/jyothi/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
